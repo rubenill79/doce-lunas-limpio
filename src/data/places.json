@@ -1,0 +1,119 @@
+{
+  "months": {
+    "1": {
+      "coords": [
+        -3.499851,
+        40.594499
+      ],
+      "scale": 5,
+      "rotationZ": 170
+    },
+    "2": {
+      "coords": [
+        -3.50783,
+        40.598212
+      ],
+      "scale": 5,
+      "rotationZ": 59
+    },
+    "3": {
+      "coords": [
+        -3.500717,
+        40.597947
+      ],
+      "scale": 5,
+      "rotationZ": 271,
+      "elevation": 3
+    },
+    "4": {
+      "coords": [
+        -3.616306,
+        40.543156
+      ],
+      "rotationZ": 91,
+      "scale": 5
+    },
+    "5": {
+      "scale": 28,
+      "coords": [
+        -3.692835,
+        40.413705
+      ],
+      "rotationZ": 81
+    },
+    "6": {
+      "coords": [
+        -3.66535,
+        40.486266
+      ],
+      "scale": 10,
+      "rotationZ": 282
+    },
+    "7": {
+      "coords": [
+        -3.50425,
+        40.597547
+      ],
+      "scale": 5,
+      "rotationZ": 131
+    },
+    "8": {
+      "scale": 5,
+      "coords": [
+        -3.681847,
+        40.413518
+      ],
+      "rotationZ": 287
+    },
+    "9": {
+      "coords": [
+        -3.67333,
+        40.514796
+      ],
+      "scale": 5,
+      "rotationZ": 164,
+      "elevation": 0
+    },
+    "10": {
+      "scale": 5,
+      "coords": [
+        -5.927776,
+        37.405878
+      ],
+      "rotationZ": 24
+    },
+    "11": {
+      "coords": [
+        -3.50501,
+        40.598143
+      ],
+      "scale": 5,
+      "rotationZ": 55
+    },
+    "12": {
+      "coords": [
+        -3.605593,
+        40.565992
+      ],
+      "scale": 5,
+      "rotationZ": 128
+    }
+  },
+  "stations": {
+    "madrid-atocha": {
+      "rotationZ": 52,
+      "coords": [
+        -3.689586,
+        40.405245
+      ]
+    },
+    "sevilla-santa-justa": {
+      "rotationZ": 135,
+      "coords": [
+        -5.973708,
+        37.39329
+      ],
+      "elevation": 0
+    }
+  }
+}

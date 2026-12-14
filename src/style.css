@@ -1,0 +1,23 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#app {
+  margin: 0;
+  height: 100%;
+  background: #0b1020; /* PLACEHOLDER: paleta pendiente */
+  color: #f4f1ea;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  -webkit-text-size-adjust: 100%;
+  overscroll-behavior: none;
+}
+
+/* Móvil: evitar el zoom por doble toque y el rebote del scroll fuera del mapa */
+body {
+  overflow: hidden;
+  touch-action: manipulation;
+}

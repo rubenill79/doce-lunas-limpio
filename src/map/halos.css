@@ -1,0 +1,86 @@
+/* Halos de los meses a zoom bajo (ver halos.ts). Paleta nocturno cálido: azul noche + dorado. */
+
+.halo-anchor {
+  width: 44px;
+  height: 44px;
+}
+
+.halo {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  transition:
+    opacity 0.4s ease,
+    transform 0.4s ease;
+}
+
+/* A zoom alto ya se ven los modelos: el halo se desvanece y deja de recibir toques */
+.halo--hidden {
+  opacity: 0;
+  transform: scale(0.6);
+  pointer-events: none;
+}
+
+.halo__core {
+  position: absolute;
+  inset: 8px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  font-size: 0.95rem;
+  font-weight: 700;
+}
+
+.halo__ring {
+  position: absolute;
+  inset: 0;
+  border: 2px solid #ffd36b;
+  border-radius: 50%;
+  opacity: 0;
+}
+
+.halo--unlocked .halo__core {
+  background: #ffd36b;
+  color: #1a1405;
+  box-shadow: 0 0 16px 4px rgb(255 211 107 / 0.55);
+}
+
+.halo--unlocked .halo__ring {
+  animation: halo-pulse 2.4s ease-out infinite;
+}
+
+.halo--locked .halo__core {
+  border: 1px solid rgb(244 241 234 / 0.4);
+  background: rgb(11 16 32 / 0.8);
+  color: rgb(244 241 234 / 0.65);
+}
+
+.halo--active .halo__core {
+  outline: 2px solid #fff;
+  outline-offset: 2px;
+}
+
+@keyframes halo-pulse {
+  from {
+    opacity: 0.9;
+    transform: scale(0.55);
+  }
+  to {
+    opacity: 0;
+    transform: scale(1.9);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .halo--unlocked .halo__ring {
+    opacity: 0.5;
+    animation: none;
+  }
+}
